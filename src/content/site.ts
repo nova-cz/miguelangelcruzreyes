@@ -59,8 +59,8 @@ export const ui = {
       en: "Computer Science Engineering student at BUAP (GPA 9.8/10), based in Puebla, Mexico. Seeking SWE / AI internships for 2027.",
     } as L,
     p2: {
-      es: "2.º lugar en el UPAEP BI Hackathon y en FEPRO, 3.º en DigiEduHack y finalista de ICPC México. He puesto agentes de IA en producción para clientes de EE. UU. y sitios web para negocios en Australia.",
-      en: "2nd place at the UPAEP BI Hackathon and FEPRO, 3rd at DigiEduHack, and ICPC Mexico finalist. I have shipped AI agents for US clients and websites for businesses in Australia.",
+      es: "2.º lugar en el UPAEP BI Hackathon y en FEPRO, 3.º en el Reto AgroCebada de FIRA y en DigiEduHack, y finalista de ICPC México. He puesto agentes de IA en producción para clientes de EE. UU. y sitios web para negocios en Australia.",
+      en: "2nd place at the UPAEP BI Hackathon and FEPRO, 3rd at the FIRA AgroCebada Challenge and DigiEduHack, and ICPC Mexico finalist. I have shipped AI agents for US clients and websites for businesses in Australia.",
     } as L,
     cta: { es: "Contáctame", en: "Get in touch" } as L,
     ctaWorks: { es: "Proyectos", en: "Works" } as L,
@@ -215,23 +215,27 @@ export const works: Work[] = [
       { es: "App con visualización 3D en Streamlit.", en: "Streamlit app with a 3D visualization." },
     ],
     role: {
-      es: "Responsable de la evaluación común de modelos (T03) en un equipo de 5.",
-      en: "Owner of the shared model evaluation (T03) in a team of 5.",
+      es: "Diseñé el UX/UI de la app y fui responsable de la evaluación común de modelos, en un equipo de 5.",
+      en: "Designed the app's UX/UI and owned the shared model evaluation, in a team of 5.",
     },
     roleTitle: "Full-stack Developer",
     roleAreas: [
+      { es: "UX/UI", en: "UX/UI" },
       { es: "Frontend", en: "Frontend" },
       { es: "Construcción de los modelos de ML", en: "Building the ML models" },
       { es: "Construcción de las reglas", en: "Building the rules" },
     ],
-    outcome: { es: "En curso: resultados pendientes.", en: "In progress: results pending." },
+    outcome: {
+      es: "3.er lugar en el Reto AgroCebada 2026 de FIRA, entre 122 equipos y 513 estudiantes de 17 universidades. Ningún modelo complejo superó con claridad a la mediana de rendimiento de cada municipio, así que elegimos la opción más simple y la app muestra qué tan confiable es cada estimación.",
+      en: "3rd place at FIRA's Reto AgroCebada 2026, among 122 teams and 513 students from 17 universities. No complex model clearly beat the median yield of each municipality, so we chose the simpler option, and the app shows how reliable each estimate is.",
+    },
     title: "AgroCebada",
     kind: "project",
     year: "2026",
-    badge: { es: "Reto FIRA 2026 · en curso", en: "FIRA 2026 Challenge · in progress" },
+    badge: { es: "🥉 3.er lugar Reto FIRA 2026", en: "🥉 3rd place FIRA 2026 Challenge" },
     summary: {
-      es: "Predicción de rendimiento de cebada para 59 parcelas reservadas, con datos geoespaciales y satelitales y 28k registros históricos. Modelos de ML con evaluación out-of-fold. Equipo de 5; soy responsable de la evaluación común de modelos (T03).",
-      en: "Barley yield prediction for 59 held-out plots using geospatial and satellite data and 28k historical records. ML models with out-of-fold evaluation. Team of 5; I own the shared model evaluation (T03).",
+      es: "Predicción de rendimiento de cebada para 59 parcelas reservadas, con datos geoespaciales y satelitales y 28k registros históricos. Modelos de ML con evaluación out-of-fold. Equipo de 5; hice el UX/UI de la app y la evaluación común de modelos.",
+      en: "Barley yield prediction for 59 held-out plots using geospatial and satellite data and 28k historical records. ML models with out-of-fold evaluation. Team of 5; I did the app's UX/UI and the shared model evaluation.",
     },
     stack: ["Python", "Rasterio", "QGIS", "Streamlit"],
     demo: "https://agrocebada-2026-production.up.railway.app/",
@@ -590,6 +594,10 @@ export const awards: { text: L; detail?: L; photos?: Photo[] }[] = [
   {
     text: { es: "🥈 2.º lugar · FEPRO BUAP 2026", en: "🥈 2nd place · FEPRO BUAP 2026" },
     detail: { es: "PawAlert · FEPRO BUAP 2026, categoría empresa", en: "PawAlert · FEPRO BUAP 2026, company category" },
+  },
+  {
+    text: { es: "🥉 3.er lugar · Reto AgroCebada 2026 (FIRA)", en: "🥉 3rd place · AgroCebada Challenge 2026 (FIRA)" },
+    detail: { es: "AgroCebada · noviembre 2026", en: "AgroCebada · November 2026" },
   },
   {
     text: { es: "🥉 3.er lugar · DigiEduHack 2025", en: "🥉 3rd place · DigiEduHack 2025" },

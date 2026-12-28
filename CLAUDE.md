@@ -77,8 +77,8 @@ Orden fijo: 1. AgroCebada, 2. PawAlert, 3. TlamatIA. Después van AquaBI y los a
    - Datos geoespaciales y satelitales (Rasterio, QGIS) y 28k registros históricos.
    - Modelos de ML con evaluación out-of-fold.
    - App con visualización 3D en Streamlit: https://agrocebada-2026-production.up.railway.app/
-   - Mi rol: responsable de la evaluación común de modelos (T03).
-   - Estado: en curso, resultados pendientes. No pongas premio.
+   - Mi rol: UX/UI de la app y responsable de la evaluación común de modelos (T03).
+   - Estado: terminado. 🥉 3er lugar entre 122 equipos y 513 estudiantes de 17 universidades.
 2. **PawAlert.** 🥈 2º lugar en FEPRO (año: TODO).
    - Plataforma de coordinación de rescate animal: mapa de reportes, gamificación, trust score y módulo de aliados.
    - React Native + Expo + Supabase. 330 tests con 100% de aprobación.
@@ -119,6 +119,7 @@ Quitar, o mover a "Other": YC Directory y AI Resume Analyzer, porque son de tuto
 ### Premios
 - 🥈 2º lugar, UPAEP Business Intelligence Hackathon 2026 (AquaBI), abril 2026.
 - 🥈 2º lugar, FEPRO (PawAlert). Año: TODO.
+- 🥉 3er lugar, Reto AgroCebada 2026 de FIRA (AgroCebada), noviembre 2026.
 - 🥉 3er lugar, DigiEduHack 2025 (TlamatIA), noviembre 2025.
 - ICPC Mexico Finals 2025 (ITESO, Guadalajara, 7–8 nov): clasifiqué a la final nacional representando a BUAP. Equipo: Miguel Angel Cruz Reyes, Osmar Javier Hernández Prado y Emmitt Bryan Mendez Atlatenco; coach Pedro Bello López.
   - El certificado oficial dice 116º lugar. Muestra "ICPC Mexico Finalist" y el certificado; no pongas otro número.
